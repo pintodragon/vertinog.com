@@ -1,0 +1,36 @@
+# This workflow runs automatically on pushes to the main branch
+name: Deploy Resume Site
+
+on:
+  push:
+    branches:
+      - mainline # Change 'main' to your primary branch if different
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      # 1. Check out the code
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Setup Node.js environment
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20' # Use your desired Node version
+
+      # 3. Install dependencies (required for the build tools)
+      - name: Install dependencies
+        run: npm install
+
+      # 4. Build the project (runs the 'tsc' or 'vite' command)
+      - name: Build Project
+        run: npx tsc # Or 'npm run build' if you use a bundler
+
+      # 5. Deploy the contents of the 'dist' folder to GitHub Pages
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist #
