@@ -1,39 +1,41 @@
-# Justin Chrysler Portfolio
+# Project Documentation: vertinog.com
 
-A responsive, single-page web portfolio built with React and TypeScript.
+## Overview
 
-This website showcases my professional journey and technical skills, designed to provide a clean, modern, and highly scalable presentation of my work.
+`vertinog.com` is a Single Page Application (SPA) professional portfolio built with **React** and **TypeScript**. The site is designed to showcase the technical skills, work experience, and education of Justin Chrysler in a modern, highly readable, and visually engaging manner.
 
-## 🚀 Live Demo
-(Run `npm run dev` to see the live site)
+The architecture is built around a central state manager (`src/App.tsx`) that controls the currently visible section (`Hero`, `Experience`, `Education`, etc.), providing a smooth, fast SPA user experience without traditional page reloads.
 
-## 🛠️ Tech Stack
-*   **Frontend:** React, TypeScript, Tailwind CSS
+## 🚀 Features & Design Focus
+
+*   **SPA Experience:** Uses React state management (`useState`) to toggle visible sections, enhancing perceived performance and user flow.
+*   **Modern Aesthetics:** Refactored using Tailwind CSS to achieve a high-contrast, professional, and aesthetically pleasing design, moving away from a "bland" or simple line-by-line presentation.
+*   **Data Richness:** Structured to cleanly display complex data (like work history and education timelines) using visual cues (e.g., timelines, cards) for maximum readability.
+*   **Type Safety:** Utilizes TypeScript interfaces extensively in the `src/data` directory to ensure all data sources are type-checked and predictable.
+
+## 🛠️ Technical Stack
+
+*   **Frontend:** React.js, TypeScript
 *   **Styling:** Tailwind CSS
-*   **Architecture:** Client-Side Routing (SPA)
-*   **Data Handling:** TypeScript interfaces and data modules.
+*   **Architecture:** SPA State Management
+*   **Data:** Typed JSON/TS modules (`src/data/*`)
 
-## 📖 Project Structure
-The application is structured as a Single Page Application (SPA) where all major sections (Hero, Experience, Education, etc.) are loaded and managed by a centralized router in `src/App.tsx`, which swaps views using React state.
+## ⚙️ Development Workflow
 
-## ⚙️ Setup & Local Development
-1.  **Prerequisites:** Ensure you have Node.js and npm installed.
-2.  **Installation:**
-    ```bash
-    npm install
-    ```
-3.  **Development Server:**
-    ```bash
-    npm run dev
-    ```
-4.  **Building for Production:**
-    ```bash
-    npm run build
-    ```
-    *Note: The build process now runs linting first to enforce code quality.*
+The project enforces code quality through a rigorous build script defined in `package.json`:
 
-## 🤝 Contributing
-Feel free to contribute or suggest improvements!
+1.  **Linting:** Runs ESLint checks (`npm run lint`) to enforce code style and catch potential errors.
+2.  **Typing Check:** Runs TypeScript compiler (`tsc -b`) to ensure 100% type safety across all modules.
+3.  **Building:** Compiles the application for production readiness using Vite (`vite build`).
+
+## 📁 Directory Structure
+
+*   `src/App.tsx`: The core router and state manager.
+*   `src/components/*`: Global, reusable UI components (e.g., `Header.tsx`, `Footer.tsx`).
+*   `src/sections/*`: Primary, full-page components that define the unique content view for each section (e.g., `Hero.tsx`, `Experience.tsx`).
+*   `src/data/*`: Central source of truth for all static, typed content data.
 
 ---
-*This project was refactored from a simple static layout to a robust SPA architecture to improve user experience and maintainability.*
+***
+*This project demonstrates mastery of modern React component architecture, robust data management with TypeScript, and modern, responsive UI/UX design principles using Tailwind CSS.*
+***
