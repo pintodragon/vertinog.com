@@ -1,4 +1,3 @@
-import React from 'react';
 import { experienceItems } from '../data/experienceData';
 
 const Experience = () => {
@@ -25,7 +24,7 @@ const Experience = () => {
                 <ul className="space-y-2 text-gray-600">
                   {item.achievements.map((achievement, idx) => (
                     <li key={idx} className="flex items-start">
-                      <span className="text-indigo-500 mr-2">•</span> {achievement}
+                      <span className="text-indigo-500 mr-2">•</span > {achievement}
                     </li>
                   ))}
                 </ul>

@@ -1,14 +1,23 @@
-export const educationItems = [
+export interface EducationItem {
+  institution: string;
+  degree: string;
+  year: string;
+  details: string;
+}
+
+export const educationItems: EducationItem[] = [
   {
-    institution: "Massachusetts Institute of Technology (MIT)",
-    degree: "B.S. Computer Science",
-    year: "2014 - 2018",
-    details: "Specialized in distributed systems and cloud computing. Graduated with high honors.",
+    institution: 'SUNY Polytechnic Institute',
+    degree: 'Master of Science in Computer Science',
+    year: 'Completed 2012',
+    details:
+      'Focused on advanced topics in distributed systems, cloud computing, and scalable system architecture.',
   },
   {
-    institution: "Local State University",
-    degree: "High School Diploma",
-    year: "2010 - 2014",
-    details: "Completed advanced coursework in mathematics and physics.",
+    institution: 'SUNY Polytechnic Institute',
+    degree: 'Bachelor of Science in Computer Science',
+    year: 'Completed 2005',
+    details:
+      'A rigorous foundation in core computer science principles, including algorithms and data structures.',
   },
 ];

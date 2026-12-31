@@ -1,4 +1,3 @@
-import React from 'react';
 import { toolsItems } from '../data/toolsData';
 
 const Tools = () => {
@@ -7,7 +6,6 @@ const Tools = () => {
       <div className="container mx-auto px-4 max-w-5xl">
         <h2 className="text-4xl font-bold text-gray-800 mb-12 text-center">Tools & Skills</h2>
 
-        {/* Optional: Group tools by category for better UX */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {toolsItems.map((tool, index) => (
             <div key={index} className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-t-4 border-indigo-500">
