@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Hero from './sections/Hero';
@@ -10,7 +10,7 @@ import Contact from './sections/Contact';
 // Define type for page keys (for TypeScript safety)
 type PageKey = 'home' | 'experience' | 'education' | 'tools' | 'contact';
 
-const App: React.FC = () => {
+const App = () => {
   // Initialize state to 'home' (Hero section)
   const [currentPage, setCurrentPage] = useState<PageKey>('home');
 
@@ -41,7 +41,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen font-sans antialiased bg-white scroll-smooth">
+    <div className="min-h-screen font-sans antialiased bg-white scroll-smooth text-gray-800">
       {/* 1. Global Navigation: Pass the state handler down */}
       <Header setPage={setPage} />
 
