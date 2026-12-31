@@ -12,10 +12,8 @@ import Contact from '../sections/Contact';
 
 const App = () => {
   return (
-    // Added scroll-smooth class for CSS-driven s
-mooth scrolling behavior
-    <div className="min-h-screen font-sans antial
-iased bg-white scroll-smooth">
+    // Added scroll-smooth class for CSS-driven smooth scrolling behavior
+    <div className="min-h-screen font-sans antialiased bg-white scroll-smooth">
       {/* 1. Global Navigation */}
       <Header />
 
