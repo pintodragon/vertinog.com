@@ -1,5 +1,3 @@
-import React from 'react';
-
 const Hero = () => {
   return (
     <section id="hero" className="py-24 bg-gray-50 text-center">

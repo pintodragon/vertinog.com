@@ -1,75 +1,39 @@
-# React + TypeScript + Vite
+# Justin Chrysler Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, single-page web portfolio built with React and TypeScript.
 
-Currently, two official plugins are available:
+This website showcases my professional journey and technical skills, designed to provide a clean, modern, and highly scalable presentation of my work.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
+(Run `npm run dev` to see the live site)
 
-## React Compiler
+## 🛠️ Tech Stack
+*   **Frontend:** React, TypeScript, Tailwind CSS
+*   **Styling:** Tailwind CSS
+*   **Architecture:** Client-Side Routing (SPA)
+*   **Data Handling:** TypeScript interfaces and data modules.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📖 Project Structure
+The application is structured as a Single Page Application (SPA) where all major sections (Hero, Experience, Education, etc.) are loaded and managed by a centralized router in `src/App.tsx`, which swaps views using React state.
 
-## Expanding the ESLint configuration
+## ⚙️ Setup & Local Development
+1.  **Prerequisites:** Ensure you have Node.js and npm installed.
+2.  **Installation:**
+    ```bash
+    npm install
+    ```
+3.  **Development Server:**
+    ```bash
+    npm run dev
+    ```
+4.  **Building for Production:**
+    ```bash
+    npm run build
+    ```
+    *Note: The build process now runs linting first to enforce code quality.*
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🤝 Contributing
+Feel free to contribute or suggest improvements!
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+---
+*This project was refactored from a simple static layout to a robust SPA architecture to improve user experience and maintainability.*
